@@ -1,0 +1,5 @@
+python-psycopg2 source: file-without-copyright-information
+python-psycopg2 source: no-debian-changes
+python-psycopg2 source: source-contains-prebuilt-windows-binary
+python-psycopg2 source: source-is-missing
+python-psycopg2 source: source-package-encodes-python-version
