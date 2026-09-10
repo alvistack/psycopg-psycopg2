@@ -1,0 +1,5 @@
+python-psycopg2 (100:2.9.13-1) UNRELEASED; urgency=medium
+
+  * https://github.com/psycopg/psycopg2/releases/tag/2.9.13
+
+ -- Wong Hoi Sing Edison <hswong3i@pantarei-design.com>  Thu, 10 Sep 2026 16:12:29 +0800
